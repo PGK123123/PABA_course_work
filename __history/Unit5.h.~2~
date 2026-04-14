@@ -1,0 +1,25 @@
+//---------------------------------------------------------------------------
+
+#ifndef Unit5H
+#define Unit5H
+//---------------------------------------------------------------------------
+#include <System.Classes.hpp>
+#include <Vcl.Controls.hpp>
+#include <Vcl.StdCtrls.hpp>
+#include <Vcl.Forms.hpp>
+#include <Vcl.ExtCtrls.hpp>
+//---------------------------------------------------------------------------
+class TSearchForma : public TForm
+{
+__published:	// IDE-managed Components
+	TPanel *Panel1;
+	TLabel *Label1;
+	TButton *Button1;
+private:	// User declarations
+public:		// User declarations
+	__fastcall TSearchForma(TComponent* Owner);
+};
+//---------------------------------------------------------------------------
+extern PACKAGE TSearchForma *SearchForma;
+//---------------------------------------------------------------------------
+#endif

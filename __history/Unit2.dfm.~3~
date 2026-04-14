@@ -1,0 +1,51 @@
+object DeleteForma: TDeleteForma
+  Left = 0
+  Top = 0
+  Caption = #1059#1076#1072#1083#1077#1085#1080#1077' '#1079#1072#1087#1080#1089#1080' / '#1041#1044#1055#1055
+  ClientHeight = 251
+  ClientWidth = 444
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = 'Segoe UI'
+  Font.Style = []
+  TextHeight = 15
+  object Panel1: TPanel
+    Left = 0
+    Top = 0
+    Width = 444
+    Height = 251
+    Align = alClient
+    TabOrder = 0
+    object Label1: TLabel
+      Left = 40
+      Top = 40
+      Width = 314
+      Height = 19
+      Caption = #1042#1074#1077#1076#1080#1090#1077' id '#1087#1086#1084#1077#1097#1077#1085#1080#1103', '#1082#1086#1090#1086#1088#1086#1077' '#1093#1086#1090#1080#1090#1077' '#1091#1076#1072#1083#1080#1090#1100' : '
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -14
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Button1: TButton
+      Left = 270
+      Top = 82
+      Width = 75
+      Height = 25
+      Caption = #1059#1076#1072#1083#1080#1090#1100
+      TabOrder = 0
+      OnClick = Button1Click
+    end
+    object Edit1: TEdit
+      Left = 104
+      Top = 83
+      Width = 121
+      Height = 23
+      TabOrder = 1
+    end
+  end
+end

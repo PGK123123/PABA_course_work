@@ -1,0 +1,39 @@
+//---------------------------------------------------------------------------
+#include <vcl.h>
+#pragma hdrstop
+#include "Unit3.h"
+#include "Unit1.h"
+//---------------------------------------------------------------------------
+#pragma package(smart_init)
+#pragma resource "*.dfm"
+TAddForma *AddForma;
+//---------------------------------------------------------------------------
+__fastcall TAddForma::TAddForma(TComponent* Owner)
+	: TForm(Owner)
+{
+}
+//---------------------------------------------------------------------------
+void __fastcall TAddForma::Button4Click(TObject *Sender)
+{
+	Rooms[room_count].id = StrToInt(Editid->Text);
+	WideCharToMultiByte(CP_ACP, 0, (Editpurpose->Text).c_str(), -1, Rooms[room_count].purpose, 50, NULL, NULL);
+	WideCharToMultiByte(CP_ACP, 0, (Editperson->Text).c_str(), -1, Rooms[room_count].person, 50, NULL, NULL);
+	Rooms[room_count].x1 = StrToInt(Editx1->Text);
+	Rooms[room_count].y1 = StrToInt(Edity1->Text);
+	Rooms[room_count].x2 = StrToInt(Editx2->Text);
+	Rooms[room_count].y2 = StrToInt(Edity2->Text);
+	room_count++;
+	ShowMessage("Данные успешно добавлены");
+	Close();
+	Editid->Text ="";
+	Editpurpose->Text ="";
+	Editperson->Text ="";
+	Editx1->Text = "";
+	Edity1->Text = "";
+	Editx2->Text = "";
+	Edity2->Text = "";
+}
+//---------------------------------------------------------------------------
+
+
+

@@ -1,0 +1,24 @@
+//---------------------------------------------------------------------------
+
+#ifndef Unit4H
+#define Unit4H
+//---------------------------------------------------------------------------
+#include <System.Classes.hpp>
+#include <Vcl.Controls.hpp>
+#include <Vcl.StdCtrls.hpp>
+#include <Vcl.Forms.hpp>
+//---------------------------------------------------------------------------
+class TChangeNum1Form : public TForm
+{
+__published:	// IDE-managed Components
+	TButton *Button1;
+	TEdit *Edit4;
+	TLabel *Label1;
+private:	// User declarations
+public:		// User declarations
+	__fastcall TChangeNum1Form(TComponent* Owner);
+};
+//---------------------------------------------------------------------------
+extern PACKAGE TChangeNum1Form *ChangeNum1Form;
+//---------------------------------------------------------------------------
+#endif

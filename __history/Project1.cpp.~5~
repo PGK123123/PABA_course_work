@@ -1,0 +1,51 @@
+//---------------------------------------------------------------------------
+
+#include <vcl.h>
+#pragma hdrstop
+#include <tchar.h>
+//---------------------------------------------------------------------------
+USEFORM("Unit3.cpp", AddForma);
+USEFORM("Unit4.cpp", ChangeNum1Form);
+USEFORM("Unit5.cpp", SearchForma);
+USEFORM("Unit2.cpp", DeleteForma);
+USEFORM("Unit1.cpp", MainForm);
+USEFORM("Unit6.cpp", ChangeNum2Form);
+USEFORM("Unit7.cpp", AddTovarForma);
+USEFORM("Unit8.cpp", DeleteTovarForma);
+USEFORM("Unit9.cpp", SearchTovarForma);
+//---------------------------------------------------------------------------
+int WINAPI _tWinMain(HINSTANCE, HINSTANCE, LPTSTR, int)
+{
+	try
+	{
+		Application->Initialize();
+		Application->MainFormOnTaskBar = true;
+		Application->CreateForm(__classid(TMainForm), &MainForm);
+		Application->CreateForm(__classid(TDeleteForma), &DeleteForma);
+		Application->CreateForm(__classid(TAddForma), &AddForma);
+		Application->CreateForm(__classid(TChangeNum1Form), &ChangeNum1Form);
+		Application->CreateForm(__classid(TSearchForma), &SearchForma);
+		Application->CreateForm(__classid(TChangeNum2Form), &ChangeNum2Form);
+		Application->CreateForm(__classid(TAddTovarForma), &AddTovarForma);
+		Application->CreateForm(__classid(TDeleteTovarForma), &DeleteTovarForma);
+		Application->CreateForm(__classid(TSearchTovarForma), &SearchTovarForma);
+		Application->Run();
+	}
+	catch (Exception &exception)
+	{
+		Application->ShowException(&exception);
+	}
+	catch (...)
+	{
+		try
+		{
+			throw Exception("");
+		}
+		catch (Exception &exception)
+		{
+			Application->ShowException(&exception);
+		}
+	}
+	return 0;
+}
+//---------------------------------------------------------------------------

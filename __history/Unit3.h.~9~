@@ -1,0 +1,45 @@
+//---------------------------------------------------------------------------
+
+#ifndef Unit3H
+#define Unit3H
+//---------------------------------------------------------------------------
+#include <System.Classes.hpp>
+#include <Vcl.Controls.hpp>
+#include <Vcl.StdCtrls.hpp>
+#include <Vcl.Forms.hpp>
+#include <Vcl.ExtCtrls.hpp>
+#include <Vcl.Grids.hpp>
+#include <Vcl.ValEdit.hpp>
+//---------------------------------------------------------------------------
+class TAddForma : public TForm
+{
+__published:	// IDE-managed Components
+	TPanel *Panel1;
+	TEdit *Editid;
+	TEdit *Editpurpose;
+	TEdit *Editperson;
+	TButton *Button4;
+	TLabel *Label1;
+	TLabel *Label3;
+	TLabel *Label4;
+	TPanel *Panel2;
+	TLabel *Label2;
+	TLabel *Label5;
+	TLabel *Label6;
+	TLabel *Label7;
+	TLabel *Label8;
+	TEdit *Editx1;
+	TEdit *Edity1;
+	TEdit *Editx2;
+	TEdit *Edity2;
+	void __fastcall Button4Click(TObject *Sender);
+private:
+bool FormOpened = false;
+public:		// User declarations
+	__fastcall TAddForma(TComponent* Owner);
+	void AddRoom();
+};
+//---------------------------------------------------------------------------
+extern PACKAGE TAddForma *AddForma;
+//---------------------------------------------------------------------------
+#endif
